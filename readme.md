@@ -24,7 +24,7 @@ We use a simple e-commerce schema with 4 tables:
 
 
 
-1.Basic Queries
+1.Basic QueriesA
 - SELECT: Retrieve customer names and emails  
 - WHERE: Find products in *Electronics* with price > 10,000  
 - ORDER BY: Sort orders by latest date  
@@ -52,4 +52,3 @@ Indexes added for faster queries:
 - `OrderItems.OrderID`, `OrderItems.ProductID`
 - `Products.Category`
 - `Customers.City`
-
